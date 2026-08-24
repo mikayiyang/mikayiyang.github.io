@@ -1,0 +1,17 @@
+# 开发与源文件（不进线上仓库）
+node_modules/
+site/
+dembrandt/
+website-content/
+resume-assets/
+pdf-qa-original/
+pdf-qa-new/
+gen_resume.py
+screenshot.mjs
+server.js
+package.json
+package-lock.json
+林艺洋-2026-03简历.md
+林艺洋-2026-03简历.pdf
+林艺洋-2026-08简历.pdf
+output/
